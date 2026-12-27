@@ -1,35 +1,10 @@
-# Book Skills · 读书知识库
+# Book Skills
 
-这里收录了 **23 本书**的读书 Skill。选一本，把它的文件夹导入 AI 助手，就可以按章节查概念、对照人物，或者用书里的方法分析一个具体问题。**无需准备电子书，也不用重新生成。**
+这里收录了我用 [book-to-skill](https://github.com/virgiliojr94/book-to-skill) 整理的部分读书 Skill。
 
-比如，导入[《乡土中国》](./from-the-soil-study/SKILL.md)后，可以这样问：
+[下载 ZIP](https://github.com/hexWars/book-skills/archive/refs/heads/main.zip) 解压后，把想读的书对应的整个文件夹放进 AI 助手的技能目录即可。
 
-> 用《乡土中国》里的“差序格局”解释一下，为什么同样是借钱，亲戚、同事和陌生人得到的回答可能完全不同？再举一个这个概念解释不了的例子。
-
-## 这些 Skill 是怎么来的？
-
-我最初是想让读过的书更方便查阅。比如记得一个概念，想把它用到眼前的问题上，却想不起该翻哪一章。把每本书整理成一个 Skill 后，AI 助手就能先看目录，再按问题找到相关笔记。
-
-整理时用到了 [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)。它能把书籍和文档整理成 AI 助手可以按需查阅的资料。每个文件夹里的 `SKILL.md` 是入口，其他文件保存章节笔记、概念或人物关系。不同书的组织方式略有不同。
-
-同一本书，大家没必要各自再做一遍。所以我把整理好的读书 Skill 单独放在这里，通过 GitHub Actions 自动更新书目和内容。想自己制作新书的 Skill，可以从上面的原项目开始。
-
-## 怎么导入？
-
-**手动导入**　点击本页上方的 **Code → Download ZIP**，解压后，把想读的那本书的整个文件夹复制到 AI 助手的技能目录。重新打开会话，用书名提问即可。请保留同目录的笔记，只复制 `SKILL.md` 会缺少资料。
-
-**使用 Skillshare**　如果已经配置好目标应用，运行以下命令即可安装《乡土中国》：
-
-```sh
-skillshare install hexWars/book-skills --skill from-the-soil-study -g
-skillshare sync -g
-```
-
-想换一本，把 `from-the-soil-study` 换成对应的文件夹名。想安装全部，把 `--skill from-the-soil-study` 换成 `--all`。
-
-## 书目
-
-点击书名查看 `SKILL.md`。这些资料是 AI 辅助整理的读书笔记，可能有疏漏。需要准确引用时，请核对原著。
+点击书名查看 `SKILL.md`。
 
 | 书名 | 作者 | 主题简介 |
 | --- | --- | --- |
